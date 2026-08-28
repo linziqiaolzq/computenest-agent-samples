@@ -15,3 +15,7 @@
 | `codeagent_fc_sandbox/` | CodeAgent 云开发助手（Claude Code + FC 云沙箱） |
 
 各子目录独立运行，详见对应 `README.md`。
+
+## PR-Agent POC
+
+本仓库用于验证 PR-Agent 的自动描述、代码评审与改进建议能力。
